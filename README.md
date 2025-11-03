@@ -95,9 +95,13 @@ Recommendations:
 ## 🏆 Highlights
 
 ✅ Accurate password security scoring
+
 ✅ Real-time improvement suggestions
+
 ✅ Custom-strength password generation
+
 ✅ Stores password history securely (local)
+
 ✅ Fully offline — privacy-focused
 
 ---
@@ -107,8 +111,11 @@ Recommendations:
 This tool is for:
 
 ✅ Personal security improvement
+
 ✅ Cybersecurity learning
+
 ✅ Ethical & educational use
+
 
 ❌ Do **NOT** use to test others' passwords without consent
 Unauthorised access testing is illegal.
